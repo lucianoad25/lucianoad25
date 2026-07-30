@@ -7,7 +7,8 @@
 📍 Madrid, España
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucianoad25/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/lucianoad25])
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucianoad25)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucianoad25@gmail.com)
 
 ---
 
@@ -19,7 +20,7 @@ Desarrollo **aplicaciones web empresariales** con .NET y Angular, con foco en ar
 - 🔄 Lideré junto al equipo la **modernización completa de un sistema de devoluciones**: migración de backend de .NET Framework a **.NET 8** y de frontend de **Blazor a Angular 15**, optimizando la arquitectura general.
 - 🏛️ Experiencia en **proyectos de administración pública**, con requisitos de seguridad y trazabilidad exigentes: autenticación mediante **certificado electrónico**, gestión de expedientes y procedimientos administrativos.
 - 🏢 También en dominios privados exigentes: **logística** (MRW), **seguros** (Grupo Sancor), **RRHH y gestión documental** (Humanage) y **retail / comercio exterior** (Musimundo).
-- 🤖 Incorporo **agentes de IA (GitHub Copilot y similares)** al flujo diario de desarrollo: generación asistida, refactors y revisión de código.
+- 🤖 Incorporo **agentes de IA (GitHub Copilot, Claude, Codex, Meta AI)** al flujo diario de desarrollo: generación asistida, refactors y revisión de código.
 - 📐 Trabajo apoyado en **DDD, CQRS, MVC, arquitectura por capas** y testing unitario.
 - 🔧 Además del código: experiencia en **integraciones vía ESB, ETLs, workflows documentales** y automatización de procesos.
 - 💼 Actualmente **Full Stack Developer en ALTEN**, en proyectos para el **Ministerio de Hacienda de España**.
@@ -64,6 +65,9 @@ Desarrollo **aplicaciones web empresariales** con .NET y Angular, con foco en ar
 **IA en el desarrollo**
 
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Meta AI](https://img.shields.io/badge/Meta%20AI-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-6E56CF?style=for-the-badge)
 
 **Herramientas y metodología**
@@ -124,9 +128,9 @@ Plataforma inmobiliaria [inmofe.com.ar](http://www.inmofe.com.ar) y sitio instit
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&hide_border=true&theme=transparent)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lucianoad25&show_icons=true&hide_border=true&theme=transparent)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact&hide_border=true&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lucianoad25&layout=compact&hide_border=true&theme=transparent)
 
 ---
 

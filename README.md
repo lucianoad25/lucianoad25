@@ -1,8 +1,8 @@
-# Luciano Adrián David
+# Luciano Adrian David
 
 ### Full Stack Developer · .NET & Angular
 
-.NET Core · Angular · TypeScript · SQL Server | DDD · CQRS · Clean Code · REST APIs · AI-assisted development
+.NET Core · Angular · TypeScript · SQL Server · MongoDB | DDD · CQRS · Clean Code · REST APIs · AI-agent development
 
 📍 Madrid, España
 

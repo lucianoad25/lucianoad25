@@ -83,7 +83,7 @@ Desarrollo **aplicaciones web empresariales** con .NET y Angular, con foco en ar
 
 | Período | Empresa | Rol | Foco |
 | --- | --- | --- | --- |
-| 2026 – Actualidad | **ALTEN** (Ministerio de Hacienda, España) | Full Stack Developer | .NET Core + Angular, SQL Server, login con certificado electrónico, desarrollo asistido por IA |
+| 2026 – Actualidad | **ALTEN** (Ministerio de Hacienda, España) | Full Stack Developer | .NET Core + Angular, SQL Server, login con certificado electrónico, desarrollo con agentes de IA |
 | 2024 – 2026 | **Hiberus** (cliente MRW) | Full Stack Developer | .NET Core 10 + Angular 20, Área Privada de Clientes, migración del sistema de devoluciones, desarrollo con agentes de IA |
 | 2021 – 2024 | **Cardinal Systems** | Full Stack Developer | Humanage: gestor documental y de RRHH — Angular 14, .NET, SQL Server, MongoDB, Hangfire |
 | 2021 | **Amadeoo** (Barcelona) | Frontend Developer | Plataforma de enseñanza de inglés online — Angular, TypeScript, SCSS |
